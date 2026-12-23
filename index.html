@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>CampusKit — Your whole semester in one tab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+    <aside class="sidebar" id="sidebar" aria-label="Sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">CK</div>
+        <div class="brand-copy">
+          <div class="brand-name">CampusKit</div>
+          <div class="brand-tag">Your whole semester in one tab</div>
+        </div>
+        <button type="button" class="icon-btn sidebar-close" id="sidebarClose" aria-label="Close menu">✕</button>
+      </div>
+      <nav class="nav" id="nav" aria-label="Main navigation"></nav>
+      <div class="sidebar-footer">
+        <div class="side-xp" id="sideXp"></div>
+        <button type="button" class="btn btn-ghost btn-sm btn-block" id="themeToggle">🌙 Dark mode</button>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        <div class="topbar-title" id="topbarTitle">Home</div>
+        <div class="topbar-right" id="topbarRight"></div>
+      </header>
+      <main class="content" id="content" tabindex="-1"></main>
+      <footer class="footer">CampusKit · Works fully offline · Everything stays in this browser</footer>
+    </div>
+  </div>
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/quest.js"></script>
+  <script src="js/doubt.js"></script>
+  <script src="js/planner.js"></script>
+  <script src="js/attendance.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/focus.js"></script>
+  <script src="js/codehelper.js"></script>
+  <script src="js/resume.js"></script>
+</body>
+</html>
